@@ -1,0 +1,85 @@
+\documentclass[a4paper,10pt]{article}
+\usepackage[left=0.75in,right=0.75in,top=0.6in,bottom=0.6in]{geometry}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{titlesec}
+\usepackage[utf8]{inputenc}
+
+% Formatting sections
+\titleformat{\section}{\large\bfseries\uppercase}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{12pt}{6pt}
+
+\begin{document}
+
+% Header
+\begin{center}
+    {\Huge \textbf{MEHEDI HASAN}} \\ \vspace{4pt}
+    Customer Operations Specialist | Aspiring Data Analyst \\ \vspace{4pt}
+    Cascais, Portugal | (+351) 920055830 | Mehedi.hasansohag@gmail.com \\
+    \href{https://www.linkedin.com/in/mehedi-hasan-582215160/}{LinkedIn Profile} | Nationality: Bangladeshi | \textbf{English: C1 (Proficient)}
+\end{center}
+
+% Summary
+\section{Professional Summary}
+Results-driven \textbf{Operations \& Support Specialist} with a Master’s in International Studies and over 7 years of experience in high-volume, 24/7 service environments. Currently transitioning into \textbf{IT \& BPO Operations}, leveraging a strong foundation in \textbf{Python Programming}, \textbf{Data Analysis}, and \textbf{CRM Management}. Proven track record of exceeding operational KPIs (CSAT, NPS) and maintaining strict Service Level Agreements (SLA). Adept at complex conflict resolution, multilingual communication, and utilizing data-driven insights to optimize customer workflows.
+
+% Skills
+\section{Core Competencies \& Technical Skills}
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Data Science \& Technical Proficiency:} Python (Pandas, NumPy, Matplotlib), SQL (Basic), Data Visualization, Statistical Analysis.
+    \item \textbf{Software \& CRM:} Advanced proficiency in MS Excel (Pivot Tables, VLOOKUP), Opera PMS, POS Systems, and MS Office 365.
+    \item \textbf{Troubleshooting:} System logic verification, database integrity checks, and technical issue reporting.
+    \item \textbf{Customer Operations:} SLA Adherence, First Call Resolution (FCR), Average Handling Time (AHT) optimization, Inbound/Outbound Inquiry Management, Tier 1 Escalation Handling.
+\end{itemize}
+
+% Experience
+\section{Professional Experience}
+
+\textbf{Grande Real Villa Itália Hotel \& Spa} \hfill Cascais, Portugal \\
+\textit{Guest Relations \& Operational Support Associate} \hfill Apr 2023 – Current
+\begin{itemize}[leftmargin=*, noitemsep]
+    \item \textbf{SLA Management:} Executed daily operational workflows to ensure guest inquiries and service requests were resolved within standard response times, contributing to high retention rates.
+    \item \textbf{Transaction \& Data Integrity:} Operated internal Point of Sale (POS) systems to process complex billing transactions, minimizing financial discrepancies through rigorous data verification.
+    \item \textbf{Escalation Resolution:} Acted as the first point of contact for service deviations, employing empathy and conflict resolution techniques to de-escalate issues without requiring supervisory intervention.
+    \item \textbf{Cross-Functional Collaboration:} Coordinated with internal departments to ensure seamless service delivery aligned with brand standards.
+\end{itemize}
+\vspace{6pt}
+
+\textbf{Amari Dhaka} \hfill Dhaka, Bangladesh \\
+\textit{Front Office Communications Specialist (Guest Service Agent)} \hfill Oct 2018 – Nov 2021
+\begin{itemize}[leftmargin=*, noitemsep]
+    \item \textbf{Switchboard Operations:} Managed a high volume of telephonic inquiries regarding reservations, rates, and facility information, ensuring 100\% call capture and routing accuracy.
+    \item \textbf{CRM Database Management:} Maintained comprehensive digital records of guest profiles and bookings in the central management system, ensuring data accuracy for future reporting and auditing.
+    \item \textbf{Revenue Recovery:} Managed reservation modifications and cancellations efficiently to maximize occupancy and mitigate revenue loss.
+    \item \textbf{Client Relationship Management:} Built rapport with distressed clients to resolve complaints promptly, protecting the brand image and ensuring positive CSAT scores.
+\end{itemize}
+\vspace{6pt}
+
+\textbf{InterContinental Kuala Lumpur} \hfill Kuala Lumpur, Malaysia \\
+\textit{Client Experience \& Dispute Resolution Executive} \hfill Sep 2016 – Sep 2018
+\begin{itemize}[leftmargin=*, noitemsep]
+    \item \textbf{Dispute Management:} Managed the end-to-end check-in/check-out lifecycle, including the resolution of disputed charges and billing queries requiring detailed explanation and negotiation.
+    \item \textbf{Profile Optimization:} Updated and maintained the CRM database with specific client preferences and behavioral data to facilitate anticipatory service delivery.
+    \item \textbf{Compliance:} Strictly adhered to Standard Operating Procedures (SOPs) regarding guest privacy, data security, and service protocols.
+\end{itemize}
+
+% Education
+\section{Education}
+\textbf{Master in International Studies} \hfill Sep 2023 – Current \\
+Iscte - Instituto Universitário de Lisboa, Portugal
+
+\textbf{Bachelor in Tourism and Hospitality Management} \hfill 2020 \\
+The People's University of Bangladesh
+
+\textbf{Diploma in Hotel Management} \hfill 2017 \\
+Kolej ASA, Malaysia
+
+% Certifications
+\section{Certifications \& Training}
+\begin{itemize}[leftmargin=*, noitemsep]
+    \item \textbf{The Data Analyst Course: Complete Data Analyst Bootcamp} | Udemy \\
+    \textit{Comprehensive training in Python programming, NumPy, Pandas, and Data Pre-processing.}
+    \item \textbf{Front Office \& Operations Training} | Intercontinental Kuala Lumpur.
+\end{itemize}
+
+\end{document}
